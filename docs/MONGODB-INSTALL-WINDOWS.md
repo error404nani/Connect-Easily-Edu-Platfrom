@@ -10,10 +10,10 @@ You have **two options**: install MongoDB locally on your PC, or use **MongoDB A
 2. Create a **free cluster** (e.g. M0).
 3. Create a **database user**: Database Access → Add New User → set username and password (remember them).
 4. **Network Access** → Add IP Address → allow `0.0.0.0/0` for development (or your current IP for more security).
-5. Click **Connect** on your cluster → **Connect your application** → copy the connection string (looks like `mongodb+srv://user:password@cluster0.xxxxx.mongodb.net/`).
+5. Click **Connect** on your cluster → **Connect your application** → copy the connection string (looks like `mongodb+srv://<username>:<password>@cluster0.example.mongodb.net/`).
 6. Replace `<password>` in that string with your database user password. Use it as `MONGODB_URI` in your backend `.env`:
    ```env
-   MONGODB_URI=mongodb+srv://youruser:yourpassword@cluster0.xxxxx.mongodb.net/connect-easily?retryWrites=true&w=majority
+   MONGODB_URI=mongodb+srv://<username>:<password>@cluster0.example.mongodb.net/connect-easily?retryWrites=true&w=majority
    ```
 7. No local MongoDB install needed. Your Connect Easily backend will use this URL.
 
